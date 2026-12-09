@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brasilplugin",
+  "version": "1.0.0",
+  "description": "Dados que órgãos públicos do Brasil publicam, com a fonte e a data em cada resposta: CNPJ, CEP, marcas no INPI, processos, leis, FIPE, câmbio e mais.",
+  "author": {
+    "name": "Homecode LTDA",
+    "email": "contato@brasilplugin.com.br",
+    "url": "https://brasilplugin.com.br"
+  },
+  "homepage": "https://brasilplugin.com.br",
+  "repository": "https://github.com/vinicoder/brasilplugin-plugins",
+  "license": "MIT-0",
+  "keywords": ["brasil", "brazil", "dados públicos", "public data", "cnpj", "cep", "inpi", "fipe", "legislação", "mcp"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brasilplugin": {
+      "type": "http",
+      "url": "https://mcp.brasilplugin.com.br"
+    }
+  }
+}

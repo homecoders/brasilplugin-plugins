@@ -1,0 +1,19 @@
+{
+  "name": "brasilplugin",
+  "owner": {
+    "name": "Homecode LTDA",
+    "email": "contato@brasilplugin.com.br"
+  },
+  "metadata": {
+    "description": "Os plugins da BrasilPlugin: dados públicos do Brasil para agentes de IA."
+  },
+  "plugins": [
+    {
+      "name": "brasilplugin",
+      "source": "./brasilplugin",
+      "description": "Dados que órgãos públicos do Brasil publicam, com a fonte e a data em cada resposta: CNPJ, CEP, marcas no INPI, processos, leis, FIPE, câmbio e mais.",
+      "category": "data",
+      "homepage": "https://brasilplugin.com.br"
+    }
+  ]
+}

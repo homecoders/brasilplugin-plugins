@@ -11,7 +11,7 @@ fonte.
 No Claude Code:
 
 ```
-/plugin marketplace add vinicoder/brasilplugin-plugins
+/plugin marketplace add homecoders/brasilplugin-plugins
 /plugin install brasilplugin@brasilplugin
 ```
 

@@ -14,7 +14,7 @@ O plugin traz duas coisas:
 
 | Onde | Como |
 |---|---|
-| Claude Code | `/plugin marketplace add vinicoder/brasilplugin-plugins` e depois `/plugin install brasilplugin@brasilplugin` |
+| Claude Code | `/plugin marketplace add homecoders/brasilplugin-plugins` e depois `/plugin install brasilplugin@brasilplugin` |
 | Agentes que leem Agent Plugins | Aponte para esta pasta: o `plugin.json` e o `mcp.json` seguem o padrão 1.0.0 de agent-plugins.org |
 | OpenClaw | `openclaw mcp add brasilplugin --url https://mcp.brasilplugin.com.br --transport streamable-http --auth oauth` e `openclaw mcp login brasilplugin`. A skill está no ClawHub: `openclaw skills search brasilplugin` |
 

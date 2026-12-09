@@ -9,7 +9,7 @@
     "url": "https://brasilplugin.com.br"
   },
   "homepage": "https://brasilplugin.com.br",
-  "repository": "https://github.com/vinicoder/brasilplugin-plugins",
+  "repository": "https://github.com/homecoders/brasilplugin-plugins",
   "license": "MIT-0",
   "keywords": ["brasil", "brazil", "dados públicos", "public data", "cnpj", "cep", "inpi", "fipe", "legislação", "mcp"]
 }

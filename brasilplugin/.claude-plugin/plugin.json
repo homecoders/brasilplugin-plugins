@@ -1,5 +1,6 @@
 {
   "name": "brasilplugin",
+  "displayName": "BrasilPlugin",
   "version": "1.0.0",
   "description": "Dados que órgãos públicos do Brasil publicam, com a fonte e a data em cada resposta: CNPJ, CEP, marcas no INPI, processos, leis, FIPE, câmbio e mais.",
   "author": {
@@ -10,6 +11,9 @@
   "homepage": "https://brasilplugin.com.br",
   "repository": "https://github.com/vinicoder/brasilplugin-plugins",
   "privacyPolicyUrl": "https://brasilplugin.com.br/privacidade",
+  "termsOfServiceUrl": "https://brasilplugin.com.br/termos",
+  "supportUrl": "https://brasilplugin.com.br/contato",
+  "documentationUrl": "https://brasilplugin.com.br/conectar/claude-code",
   "license": "MIT-0",
   "keywords": [
     "brasil",
